@@ -1,0 +1,16 @@
+Clinic Booking API
+Original application code by Ammar, licensed under MIT (see LICENSE).
+No upstream source code was copied into this project; the libraries below
+are used as dependencies and are credited here.
+
+- FastAPI - MIT License
+  https://fastapi.tiangolo.com/
+  https://github.com/fastapi/fastapi
+- Pydantic - MIT License
+  https://docs.pydantic.dev/
+  https://github.com/pydantic/pydantic
+- Uvicorn - BSD-3-Clause License
+  https://www.uvicorn.org/
+  https://github.com/encode/uvicorn
+- Starlette (FastAPI dependency) - BSD-3-Clause License
+  https://www.starlette.io/
