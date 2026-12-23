@@ -6,7 +6,7 @@ A REST API for clinic appointments: check a doctor's free slots, book,
 cancel, and reschedule — with double-booking protection (including under
 concurrent requests) and clear, machine-readable errors.
 
-Built by **Ammar Studio** — AI engineering student, Egypt. [LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [GitHub](https://github.com/marbdalftah72-spec)
+Built by **Ammar Studio** — AI engineering student, Egypt. [LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [GitHub](https://github.com/marbdalftah72-spec)
 
 Original application code by **Ammar**, built using
 [FastAPI](https://fastapi.tiangolo.com/) (MIT licence). No upstream code was
